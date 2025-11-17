@@ -19,7 +19,7 @@ A Windows-only CLI tool for personal network analysis and monitoring.
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/erlave-spy-tool.git
+git clone https://github.com/Erlave/erlave-spy-tool.git
 ````
 
 2. Navigate to the project folder:
