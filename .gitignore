@@ -24,3 +24,5 @@ Thumbs.db
 
 # Logs
 *.log
+
+spy_output.txt
